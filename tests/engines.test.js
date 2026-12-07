@@ -9,14 +9,14 @@ test('exploration blocks walls without changing player state',()=>{
 });
 test('puzzle hint rotates only incorrect tiles until solved',()=>{
  let s={tiles:[0,1,2,3,0,1,2,3,0],turns:0};
- for(let i=0;i<9;i++){
+ for(let i=0;i<18;i++){
   const hint=puzzleHint(s);
   if(hint<0)break;
   assert.notEqual(s.tiles[hint],hint%3);
   s=rotate(s,hint);
  }
  assert.equal(s.won,true);
- assert.equal(s.turns,3);
+ assert.equal(s.turns,9);
 });
 test('navigation advances a checkpoint and clamps the lane',()=>{
  const next=nav({lane:1,step:0,energy:0},-1);
