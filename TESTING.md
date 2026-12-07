@@ -8,12 +8,15 @@
 - [x] Arcade lane navigation, energy collection and hazard detection.
 - [x] Four-element alchemy sequence.
 - [x] Sequential unlocks, replay, local best score and recent run history.
-- [x] Pause/resume, restart and return-to-menu navigation.
+- [x] Pause/resume blocks game input and pauses the global timer.
+- [x] Restart remounts a fresh game state.
+- [x] Web Audio sound toggle and synthesized gameplay cues.
+- [x] Difficulty selector, visible score multipliers and recent run history.
 - [x] Keyboard and touch-friendly controls.
 - [x] Responsive layout.
 
 ## Not independently verified
-- [ ] Clean npm install, npm test and npm run build.
+- [ ] Clean npm install, npm test and npm run build (latest GitHub Actions run is in progress).
 - [ ] Browser playthrough of all four completion paths.
 - [ ] Physical Android/iOS touch testing.
 - [ ] Accessibility and screen-reader audit.
