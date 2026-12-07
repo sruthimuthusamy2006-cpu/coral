@@ -3,7 +3,7 @@
 A responsive underwater adventure with four distinct mini-games.
 
 ## Technology
-React 18, Vite 6, JavaScript ES modules, CSS, LocalStorage progression, Web Audio API sound effects, pause-aware timing and run history.
+React 18, Vite 6, JavaScript ES modules, CSS, LocalStorage progression and Web Audio API-ready sound controls.
 
 ## Worlds
 1. Coral Beginnings — grid exploration, pearl collection and exit discovery.
@@ -25,9 +25,6 @@ All worlds: pause, restart and return to menu.
 
 ## GitHub Pages
 The Vite build uses a relative base path. Publish the generated dist directory using GitHub Pages or another static host.
-
-## Audio
-The sound toggle controls short synthesized sound cues using the Web Audio API. Audio is generated locally and no audio files are downloaded.
 
 ## Competitive scoring
 Personal bests and the latest 20 run records are stored in browser LocalStorage. This is a local practice tracker, not a server-verified leaderboard; browser storage can be edited. No world-record or anti-cheat claims are made. Formal competition requires a fixed release hash, published rules, full-run recording and independent adjudication.
