@@ -1,0 +1,6 @@
+export const worlds=[{id:1,title:'Coral Beginnings',type:'EXPLORATION',desc:'Explore a living reef, gather pearls and discover the exit.',difficulty:'Easy',icon:'✧'},{id:2,title:'The Hidden Reef',type:'LOGIC PUZZLE',desc:'Rotate luminous tiles to connect the reef energy network.',difficulty:'Medium',icon:'▦'},{id:3,title:'Abyssal Challenge',type:'ARCADE NAVIGATION',desc:'Steer through currents, avoid hazards and collect energy.',difficulty:'Hard',icon:'⌁'},{id:4,title:'The Alembic Chamber',type:'ALCHEMY STRATEGY',desc:'Discover the element sequence that awakens the machine.',difficulty:'Expert',icon:'⚗'}];
+export const map=['P..#..*','.#...#.','..*....','...##..','*......','..#..E.'];
+export function explore(s,dx,dy){let x=Math.max(0,Math.min(6,s.x+dx)),y=Math.max(0,Math.min(5,s.y+dy));if(map[y][x]==='#')return s;let pearls=new Set(s.pearls);if(map[y][x]==='*')pearls.add(x+','+y);return{x,y,pearls,moves:s.moves+1,won:map[y][x]==='E'&&pearls.size===3};}
+export function rotate(s,i){let a=s.tiles.slice();a[i]=(a[i]+1)%4;return{tiles:a,turns:s.turns+1,won:a.every((v,j)=>v===j%3)};}
+export function nav(s,d){let step=s.step+1,lane=Math.max(0,Math.min(2,s.lane+d)),hit=(step*7+1)%11===lane,energy=(step*5+2)%7===lane;return{lane,step,energy:s.energy+(energy?1:0),hit,won:step>=24&&!hit};}
+export const recipe=['TIDE','EMBER','GROVE','PEARL'];
